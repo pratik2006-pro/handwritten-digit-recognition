@@ -64,6 +64,9 @@ This is a Machine Learning project that aims to recognize handwritten digits (0â
 
 ### Conclusion
 Successfully built a Handwritten Digit Recognition model using Python and Scikit-learn. Logistic Regression achieved the highest accuracy of 97.22%.
+## Project Output
+
+![Project Results](results.png)
 
 ## Author
 **Pratik Dadhich**
